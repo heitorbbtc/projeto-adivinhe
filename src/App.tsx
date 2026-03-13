@@ -132,7 +132,7 @@ export default function App(){
           onChange={(e) => setLetter(e.target.value)}
           />
 
-          <Button title="Confirmar" onClick={handleConfirm} />
+          <Button type="button" title="Confirmar" onClick={handleConfirm} />
         </div>
 
         <LettersUsed data={lettersUsed} />
